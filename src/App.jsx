@@ -6,21 +6,23 @@ import Service from "./Service";
 import Contact from "./Contact";
 import Profile from "./Profile";
 import ThemeContext from "./ThemeContext";
+import './index.css'
+
 
 const Web = () => <h3>Web Development</h3>;
 const Mobile = () => <h3>Mobile Development</h3>;
 
 function App() {
-  return (
+  return ( <center>
     <ThemeContext>
       <BrowserRouter>
         <Navbar />
 
         <Routes>
-          <Route path="/" element={<Home />} />
+          <Route path="/" element={<Home /> } />
           <Route path="/about" element={<About />} />
 
-          <Route path="/service" element={<Service />}>
+          <Route path="/Service" element={<Service />}>
             <Route path="web" element={<Web />} />
             <Route path="mobile" element={<Mobile />} />
           </Route>
@@ -29,7 +31,7 @@ function App() {
           <Route path="/profile" element={<Profile />} />
         </Routes>
       </BrowserRouter>
-    </ThemeContext>
+    </ThemeContext> </center>
   );
 }
 
